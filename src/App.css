@@ -6,9 +6,9 @@ html, body {
   height: 100%;
   width: 100%;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fdfdfd;
 }
 
-/* Optional: Make sure your root element fills the screen */
 #root {
   height: 100%;
   width: 100%;
@@ -20,10 +20,11 @@ html, body {
 header {
   width: 100%;
   height: 60px;
-  background: linear-gradient(to right, #ff0033, #ff00ff);
+  background: linear-gradient(to right, #ff00a2, #00c3ff);
   color: white;
-  line-height: 60px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
 }
 
 /* Footer Styles */
@@ -64,6 +65,7 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  width: 100%;
   padding: 0 20px;
 }
 
@@ -81,14 +83,23 @@ nav ul {
 }
 
 nav ul li {
-  margin: 0 15px;
-  cursor: pointer;
+  margin: 10px 8px; /* spacing from top and bottom */
+  padding: 0 16px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  background: white;
+  color: #004aad;
+  border-radius: 8px;
   font-weight: 500;
-  transition: color 0.3s;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 nav ul li:hover {
-  color: #ffcc00;
+  background: #ffcc00;
+  color: #003370;
 }
 
 /* Menu Icon (hamburger) */
@@ -125,9 +136,15 @@ nav .menu {
   nav ul li {
     background: linear-gradient(to right, #0066ff, #6633ff);
     color: white;
-    padding: 12px 0;
-    margin: 1px 0;
+    margin: 10px 20px;
+    height: 40px;
+    padding: 0 16px;
+    border-radius: 8px;
     text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s;
   }
 
   nav ul li:hover {

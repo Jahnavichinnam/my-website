@@ -27,10 +27,14 @@ class App extends Component {
           <h1>Welcome to Travel Buzz</h1>
           <p>Where you can explore places</p>
         </section>
-        <footer>Copyright @ 2025. All rights reserved.</footer>
+        <footer>
+          Copyright @ 2025. All rights reserved.
+        </footer>
       </>
     );
   }
 }
 
 export default App;
+
+
